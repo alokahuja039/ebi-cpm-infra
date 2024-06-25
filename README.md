@@ -11,7 +11,7 @@ This repository contains the infrastructure definitions for the project solution
 ## Setup Instructions
 
 - Clone the repository
-- Create a feature
+- Create a request branch
 
 ## Contribution Guidelines
 
