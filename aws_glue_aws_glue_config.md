@@ -3,6 +3,7 @@
 * Nombre/e-mail de Dueño y Relevo del recurso(s).
   * Jorge Luis Villanueva <jorge.villanueva@freshconsulting.com>
   * Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com>
+
 * Permisos (Seleccionar 1 o más)  
   * Databases and Tables.  
   * Crawlers and Classifiers.  
@@ -10,12 +11,15 @@
   * Jobs.  
   * Triggers.
   * Security configurations.  
+
 * Conexiones (Seleccionar 1 o más)
+
 * Almacenamiento de Datos. (Seleccionar 1 o más)  
   * Amazon S3. 
     * ebi-pro-config-data
     * ebi-pro-raw-data
     * ebi-pro-master-data
+
 * IAM Role [2]  
 * IAM Group [2]  
 
