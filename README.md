@@ -24,5 +24,5 @@ This repository contains the infrastructure definitions for the project solution
 ## Contact
 
 For any questions or issues, please contact:
- 
+
 * Jorge Villanueva: [jorge.villanueva@atomic32.com](mailto:jorge.villanueva@atomic32.com)
