@@ -2,9 +2,9 @@
 
 * Nombre/e-mail de Dueño y Relevo del recurso(s).
     * Jorge Luis Villanueva <jorge.villanueva@freshconsulting.com>
-      * Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com>
+    * Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com>
 
-* Permisos (Seleccionar 1 o más)  
+* Permisos (Seleccionar 1 o más)
     * Databases and Tables.  
     * Crawlers and Classifiers.  
     * Workflows  
@@ -14,7 +14,7 @@
 
 * Conexiones (Seleccionar 1 o más)
 
-* Almacenamiento de Datos. (Seleccionar 1 o más)  
+* Almacenamiento de Datos. (Seleccionar 1 o más)
     * Amazon S3.
         * ebi-pro-config-data
         * ebi-pro-raw-data
@@ -24,7 +24,7 @@
 * IAM Group [2]  
 
 *Notas:*  
-Para el caso de:  
+Para el caso de:
     * ML Transforms, Dev Endpoints y Notebooks deberá de adicionarse una breve justificación para la habilitación de Roles IAM.  
     * Conexión JDBC se generará la conexión en la consola. Una vez generada actualizar Usuario y Contraseña.  
 [1] Opcional.  
