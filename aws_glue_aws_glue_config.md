@@ -1,32 +1,32 @@
 # Solicitud de AWS Glue
 
 * Nombre/e-mail de Dueño y Relevo del recurso(s).
-  * Jorge Luis Villanueva <jorge.villanueva@freshconsulting.com>
-  * Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com>
+      * Jorge Luis Villanueva <jorge.villanueva@freshconsulting.com>
+    * Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com>
 
 * Permisos (Seleccionar 1 o más)  
-  * Databases and Tables.  
-  * Crawlers and Classifiers.  
-  * Workflows  
-  * Jobs.  
-  * Triggers.
-  * Security configurations.  
+    * Databases and Tables.  
+    * Crawlers and Classifiers.  
+    * Workflows  
+    * Jobs.  
+    * Triggers.
+    * Security configurations.  
 
 * Conexiones (Seleccionar 1 o más)
 
 * Almacenamiento de Datos. (Seleccionar 1 o más)  
-  * Amazon S3. 
-    * ebi-pro-config-data
-    * ebi-pro-raw-data
-    * ebi-pro-master-data
+    * Amazon S3. 
+      * ebi-pro-config-data
+      * ebi-pro-raw-data
+      * ebi-pro-master-data
 
 * IAM Role [2]  
 * IAM Group [2]  
 
 *Notas:*  
 Para el caso de:  
-  * ML Transforms, Dev Endpoints y Notebooks deberá de adicionarse una breve justificación para la habilitación de Roles IAM.  
-  * Conexión JDBC se generará la conexión en la consola. Una vez generada actualizar Usuario y Contraseña.  
+    * ML Transforms, Dev Endpoints y Notebooks deberá de adicionarse una breve justificación para la habilitación de Roles IAM.  
+    * Conexión JDBC se generará la conexión en la consola. Una vez generada actualizar Usuario y Contraseña.  
 [1] Opcional.  
 [2] Uso de infraestructura.  
 
