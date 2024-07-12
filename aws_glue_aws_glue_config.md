@@ -25,8 +25,8 @@
 
 *Notas:*  
 Para el caso de:  
-    * ML Transforms, Dev Endpoints y Notebooks deberá de adicionarse una breve justificación para la habilitación de Roles IAM.  
-    * Conexión JDBC se generará la conexión en la consola. Una vez generada actualizar Usuario y Contraseña.  
+* ML Transforms, Dev Endpoints y Notebooks deberá de adicionarse una breve justificación para la habilitación de Roles IAM.  
+* Conexión JDBC se generará la conexión en la consola. Una vez generada actualizar Usuario y Contraseña.  
 [1] Opcional.  
 [2] Uso de infraestructura.  
 
