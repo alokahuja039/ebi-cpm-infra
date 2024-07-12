@@ -1,41 +1,41 @@
 # Solicitud de Instancias Elastic Cloud Compute (EC2)
 
 * Descripción del propósito de la instancia(s). (Breve, 1 Linea)
-    * Intancias para levantar Airflow workers que ejecutan las tareas que están programadas.
+  * Intancias para levantar Airflow workers que ejecutan las tareas que están programadas.
 
 * Nombre/e-mail de Dueño y Relevo de la instancia(s).
-    * Jorge Luis Villanueva Atrisco <jorge.villanueva@atomic32.com>
-    * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
+  * Jorge Luis Villanueva Atrisco <jorge.villanueva@atomic32.com>
+  * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para la instancia(s). [1]
     ebi-[dev,stg,pro]-airflow-worker-[i]
 
 * Numero de instancias a desplegar. (Default 1)
-    * 1 en DEV
-    * 2 en STG y PRO
+  * 1 en DEV
+  * 2 en STG y PRO
 
 * Sistema Operativo. (Default Debian 12)
-    * Default
+  * Default
 
 * Tipo de instancia. (Default t3a.nano)
-    * [DEV]-t3.medium
-    * [STG]-t3.medium
-    * [PRO]-t3.large
+  * [DEV]-t3.medium
+  * [STG]-t3.medium
+  * [PRO]-t3.large
 
 * Etapa de la instancia. (Default DEV, STG y PRO)
-    * DEV, STG, PRO
+  * DEV, STG, PRO
 
 * Almacenamiento requerido. (Default 8 GB en EBS para uso del aplicativo)
-    * Default
+  * Default
 
 * Requerimiento de Software pre-instalado/cargado. [1]
-    * Python: 3.8
-    * Docker
-    * Docker-compose
-    * Htop
-    * Curl
-    * Telnet
-    * Aws client
+  * Python: 3.8
+  * Docker
+  * Docker-compose
+  * Htop
+  * Curl
+  * Telnet
+  * Aws client
 
 * Punto de montaje.(Tipo, destino y montaje) [1][2]
 
