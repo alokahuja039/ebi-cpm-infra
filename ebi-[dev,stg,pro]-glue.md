@@ -16,6 +16,12 @@
 
 * Almacenamiento de Datos. (Seleccionar 1 o más)
     * Amazon S3.
+        * ebi-dev-config-data
+        * ebi-dev-raw-data
+        * ebi-dev-master-data
+        * ebi-stg-config-data
+        * ebi-stg-raw-data
+        * ebi-stg-master-data            
         * ebi-pro-config-data
         * ebi-pro-raw-data
         * ebi-pro-master-data
