@@ -20,7 +20,7 @@
 * Tipo de instancia. (Default t3a.nano)
     * [DEV]-t3.medium
     * [STG]-t3.medium
-    * [PRO]-t3.large
+    * [PRO]-t3.medium
 
 * Etapa de la instancia. (Default DEV, STG y PRO)
     * DEV, STG, PRO
