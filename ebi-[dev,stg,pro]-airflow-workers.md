@@ -12,7 +12,7 @@
 
 * Numero de instancias a desplegar. (Default 1)
     * 1 en DEV
-    * 2 en STG y PRO
+    * 4 en STG y PRO
 
 * Sistema Operativo. (Default Debian 12)
     * Default
