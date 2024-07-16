@@ -1,7 +1,7 @@
 # Solicitud de Instancias Elastic Cloud Compute (EC2)
 
 * Descripción del propósito de la instancia(s). (Breve, 1 Linea)
-    * Intancias para levantar Airflow webservers para visualizar los DAG y proporcionar la interfaz principal para que los usuarios supervisen las ejecuciones de DAG y sus resultados.
+    * Intancias para levantar Airflow scheduler encargado de analizar los DAG, verificar su intervalo de programación y (si la programación de los DAG ya pasó) comienza a programar la ejecución de las tareas de los DAG pasándolas a los workers de Airflow.
 
 * Nombre/e-mail de Dueño y Relevo de la instancia(s).
     * Jorge Luis Villanueva Atrisco <jorge.villanueva@atomic32.com>
