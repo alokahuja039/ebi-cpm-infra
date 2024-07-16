@@ -67,6 +67,16 @@
 | ebi-pro-airflow-worker-i2.[TO_BE_DEFINED] | ebi-pro-file-system.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | EFS directory to have the dag source code                           |
 | ebi-pro-airflow-worker-i3.[TO_BE_DEFINED] | ebi-pro-file-system.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | EFS directory to have the dag source code                           |
 | ebi-pro-airflow-worker-i4.[TO_BE_DEFINED] | ebi-pro-file-system.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | EFS directory to have the dag source code                           |
+| ebi-dev-airflow-worker-i1.[TO_BE_DEFINED] | ebi-dev-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+| ebi-stg-airflow-worker-i1.[TO_BE_DEFINED] | ebi-stg-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+| ebi-stg-airflow-worker-i2.[TO_BE_DEFINED] | ebi-stg-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+| ebi-stg-airflow-worker-i3.[TO_BE_DEFINED] | ebi-stg-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+| ebi-stg-airflow-worker-i4.[TO_BE_DEFINED] | ebi-stg-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+| ebi-pro-airflow-worker-i1.[TO_BE_DEFINED] | ebi-pro-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+| ebi-pro-airflow-worker-i2.[TO_BE_DEFINED] | ebi-pro-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+| ebi-pro-airflow-worker-i3.[TO_BE_DEFINED] | ebi-pro-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+| ebi-pro-airflow-worker-i4.[TO_BE_DEFINED] | ebi-pro-airflow-metadata-i1.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Worker get and stores information about connection configuration, variables                           |
+
 
 
 
