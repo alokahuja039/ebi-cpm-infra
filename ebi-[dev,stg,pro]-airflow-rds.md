@@ -1,14 +1,14 @@
 # Solicitud de Instancia Amazon Relational Database Service (RDS)
 
 * Descripción del propósito de la instancia(s). (Breve, 1 Linea)
-    * Instancia para almacenar la metadata de Airflow-
+    * Instancia para almacenar la metadata de Airflow
 
 * Nombre/e-mail de Dueño y Relevo de la instancia(s).
     * Jorge Luis Villanueva Atrisco <jorge.villanueva@atomic32.com>
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para la instancia(s). [1]
-    * ebi-[dev,stg,pro]-airflow-metadata-ii
+    * ebi-[dev,stg,pro]-airflow-metadata-i1
 
 * Nombre propuesto para schema de base de datos. [2]
     * ebi_airflowdb
@@ -17,15 +17,19 @@
     * PostgreSQL 16.3
 
 * Tipo de instancia. (Default db.t4g.micro)
-    * db.t4g.small
+    * DEV: db.t4g.small
+    * STG, PRO: db.t4g.medium
 
 * Multi AZ. (Default Desactivado - Recomendado en instancias productivas.)
+    * DEV: Default
+    * STG, PRO: Activado
+
 * Etapa de la instancia. (Default DEV, STG y PRO)
-    * DEV, STG: Default
-    * PRO: Activado
+    * Default
 
 * Almacenamiento requerido. (Default 20 GB en EBS)
-    * 50 GB
+    * DEV: Default
+    * STG, PRO: 50 GB
 
 * Periodo de retención de Backups/Snapshots. (Default - DEV 1 día, STG 3 días y PRO 7 días)
     * Default
