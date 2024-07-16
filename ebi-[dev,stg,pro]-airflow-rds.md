@@ -21,7 +21,7 @@
 
 * Multi AZ. (Default Desactivado - Recomendado en instancias productivas.)
 * Etapa de la instancia. (Default DEV, STG y PRO)
-    * DEV, STG: Dafault
+    * DEV, STG: Default
     * PRO: Activado
 
 * Almacenamiento requerido. (Default 20 GB en EBS)
