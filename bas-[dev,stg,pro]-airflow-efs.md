@@ -11,7 +11,8 @@
     * ebi-[dev,stg,pro]-airflow-efs
 
 * File system type. (Default One Zone, Regional recomendado para etapas productivas)
-    * DEV, STG, PRO: Regional
+    * DEV: Default
+    * STG, PRO: Regional
 
 * Periodo de retención de respaldos. (Default - DEV 1 día, STG 3 días y PRO 7 días) 
     * DEV, STG, PRO: Default
