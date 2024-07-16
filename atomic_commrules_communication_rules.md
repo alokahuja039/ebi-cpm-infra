@@ -5,17 +5,8 @@
 | IP/Red y  Hostname/Dominio Origen         | IP/Red y  Hostname/Dominio Destino  | Puerto Destino | Solicita | Propósito/Servicio                                   |
 |-------------------------------------------|-------------------------------------|----------------|----------|------------------------------------------------------|
 | ebi-dev-airflow-worker-i1.[TO_BE_DEFINED] | ebi-dev-config-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i2.[TO_BE_DEFINED] | ebi-dev-config-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i3.[TO_BE_DEFINED] | ebi-dev-config-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i4.[TO_BE_DEFINED] | ebi-dev-config-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
 | ebi-dev-airflow-worker-i1.[TO_BE_DEFINED] | ebi-dev-raw-data.[TO_BE_DEFINED]    | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i2.[TO_BE_DEFINED] | ebi-dev-raw-data.[TO_BE_DEFINED]    | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i3.[TO_BE_DEFINED] | ebi-dev-raw-data.[TO_BE_DEFINED]    | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i4.[TO_BE_DEFINED] | ebi-dev-raw-data.[TO_BE_DEFINED]    | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
 | ebi-dev-airflow-worker-i1.[TO_BE_DEFINED] | ebi-dev-master-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i2.[TO_BE_DEFINED] | ebi-dev-master-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i3.[TO_BE_DEFINED] | ebi-dev-master-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
-| ebi-dev-airflow-worker-i4.[TO_BE_DEFINED] | ebi-dev-master-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
 | ebi-stg-airflow-worker-i1.[TO_BE_DEFINED] | ebi-stg-config-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
 | ebi-stg-airflow-worker-i2.[TO_BE_DEFINED] | ebi-stg-config-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
 | ebi-stg-airflow-worker-i3.[TO_BE_DEFINED] | ebi-stg-config-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
@@ -40,6 +31,15 @@
 | ebi-pro-airflow-worker-i2.[TO_BE_DEFINED] | ebi-pro-master-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
 | ebi-pro-airflow-worker-i3.[TO_BE_DEFINED] | ebi-pro-master-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
 | ebi-pro-airflow-worker-i4.[TO_BE_DEFINED] | ebi-pro-master-data.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group |
+| ebi-dev-airflow-worker-i1.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
+| ebi-stg-airflow-worker-i1.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
+| ebi-stg-airflow-worker-i2.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
+| ebi-stg-airflow-worker-i3.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
+| ebi-stg-airflow-worker-i4.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
+| ebi-pro-airflow-worker-i1.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
+| ebi-pro-airflow-worker-i2.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
+| ebi-pro-airflow-worker-i3.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
+| ebi-pro-airflow-worker-i4.[TO_BE_DEFINED] | glue.[TO_BE_DEFINED] | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use glue to execute crawlers to discover data, jobs for hard work |
 
 
 * Externas. (Internet, VPN, VPC Peering o Direct Connect)
