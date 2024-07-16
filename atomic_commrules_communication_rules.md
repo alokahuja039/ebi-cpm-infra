@@ -58,7 +58,6 @@
 | ebi-pro-airflow-worker-i2.[TO_BE_DEFINED] | ebi-pro-airflow-broker-i1.[TO_BE_DEFINED] | 6379/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Redis as broker to manage the workers                           |
 | ebi-pro-airflow-worker-i3.[TO_BE_DEFINED] | ebi-pro-airflow-broker-i1.[TO_BE_DEFINED] | 6379/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Redis as broker to manage the workers                           |
 | ebi-pro-airflow-worker-i4.[TO_BE_DEFINED] | ebi-pro-airflow-broker-i1.[TO_BE_DEFINED] | 6379/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Redis as broker to manage the workers                           |
-
 | ebi-dev-airflow-worker-i1.[TO_BE_DEFINED] | ebi-dev-file-system.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | EFS directory to have the dag source code                           |
 | ebi-stg-airflow-worker-i1.[TO_BE_DEFINED] | ebi-stg-file-system.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | EFS directory to have the dag source code                           |
 | ebi-stg-airflow-worker-i2.[TO_BE_DEFINED] | ebi-stg-file-system.[TO_BE_DEFINED] | 2049/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | EFS directory to have the dag source code                           |
