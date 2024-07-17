@@ -8,7 +8,7 @@
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para el ElastiCache. (Opcional)
-    * ebi-[dev,stg,pro]-airflow-redis-i1
+    * ebi-[dev,stg,pro]-broker-i1
 
 * Etapa del ElastiCache. (Default DEV, STG y PRO)
     * Default
