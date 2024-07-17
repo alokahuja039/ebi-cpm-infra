@@ -8,7 +8,7 @@
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para el recurso EFS. [1]
-    * ebi-[dev,stg,pro]-airflow-efs
+    * ebi-[dev,stg,pro]-file-system
 
 * File system type. (Default One Zone, Regional recomendado para etapas productivas)
     * DEV: Default
