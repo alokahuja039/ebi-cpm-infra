@@ -122,10 +122,12 @@
 
 * Externas. (Internet, VPN, VPC Peering o Direct Connect)
 
-| IP/Red y  Hostname/Dominio Origen | IP/Red y Hostname/Dominio Destino | Puerto Destino | Proxy(URL o Activo) [1] | Solicita | Propósito/Servicio | Dueño/ Relevo | Locación |
-|-----------------------------------|-----------------------------------|----------------|-------------------------|----------|--------------------|---------------|----------|
-|                                   |                                   |                |                         |          |                    |               |          |
-
+| IP/Red y  Hostname/Dominio Origen | IP/Red y Hostname/Dominio Destino | Puerto Destino | Proxy(URL o Activo) [1] | Solicita                        | Propósito/Servicio | Dueño/ Relevo | Locación |
+|-----------------------------------|-----------------------------------|----------------|-------------------------|---------------------------------|--------------------|---------------|----------|
+| ebi-pro-airflow-worker-i1.[TO_BE_DEFINED] | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
+| ebi-pro-airflow-worker-i2.[TO_BE_DEFINED] | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
+| ebi-pro-airflow-worker-i3.[TO_BE_DEFINED] | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
+| ebi-pro-airflow-worker-i4.[TO_BE_DEFINED] | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
 *Notas:*  
 [1] Uso de Infraestructura.  
 
