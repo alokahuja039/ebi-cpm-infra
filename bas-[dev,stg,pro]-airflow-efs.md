@@ -19,7 +19,6 @@
 
 * Lifecycle policy (Default Desactivado) [1]
 
-
 Para más información sobre Amazon EFS consulta:
 [Amazon Elastic File System](https://aws.amazon.com/es/efs/)
 [Creating EFS file systems](https://docs.aws.amazon.com/efs/latest/ug/creating-using-create-fs.html)
