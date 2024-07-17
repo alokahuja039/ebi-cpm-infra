@@ -4,8 +4,8 @@
 
 | Nombre completo | Correo electrónico | Workgroup                          |
 |-----------------|--------------------|------------------------------------|
-|  Jorge Luis Villanueva                |<jorge.villanueva@freshconsulting.com>                    | ebi-[dev,stg,pro]-athena-workgroup |
-|  Erick Rodriguez Alcantar               |<erick.rodriguez@freshconsulting.com>                   | ebi-[dev,stg,pro]-athena-workgroup |
+|  Jorge Luis Villanueva                |<jorge.villanueva@freshconsulting.com>                    | ebi-[dev,stg,pro]-query-workgroup |
+|  Erick Rodriguez Alcantar               |<erick.rodriguez@freshconsulting.com>                   | ebi-[dev,stg,pro]-query-workgroup |
 
 
   * Externo.
