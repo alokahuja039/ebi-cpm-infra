@@ -118,6 +118,9 @@
 | ebi-stg-airflow-scheduler-i2.[TO_BE_DEFINED] | ebi-stg-airflow-broker-i1.[TO_BE_DEFINED] | 6379/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Scheduler put the commands to be executed and gets information about the status of completed tasks                                    |
 | ebi-pro-airflow-scheduler-i1.[TO_BE_DEFINED] | ebi-pro-airflow-broker-i1.[TO_BE_DEFINED] | 6379/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Scheduler put the commands to be executed and gets information about the status of completed tasks                                    |
 | ebi-pro-airflow-scheduler-i2.[TO_BE_DEFINED] | ebi-pro-airflow-broker-i1.[TO_BE_DEFINED] | 6379/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Scheduler put the commands to be executed and gets information about the status of completed tasks                                    |
+| glue.us-east-1.amazonaws.com | ebi-dev-config-data.[TO_BE_DEFINED]       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                         |
+| glue.us-east-1.amazonaws.com | ebi-dev-raw-data.[TO_BE_DEFINED]          | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                         |
+| glue.us-east-1.amazonaws.com | ebi-dev-master-data.[TO_BE_DEFINED]       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                         |
 
 
 * Externas. (Internet, VPN, VPC Peering o Direct Connect)
