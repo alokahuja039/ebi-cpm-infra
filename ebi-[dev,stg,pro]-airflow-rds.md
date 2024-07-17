@@ -8,7 +8,7 @@
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para la instancia(s). [1]
-    * ebi-[dev,stg,pro]-airflow-metadata-i1
+    * ebi-[dev,stg,pro]-metadata-i1
 
 * Nombre propuesto para schema de base de datos. [2]
     * ebi_airflowdb
