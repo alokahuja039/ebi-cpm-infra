@@ -4,7 +4,7 @@
     * Default
 
 * Interno o Externo. (Default Interno)
-    * Defult
+    * Default
 
 * Puerto(s) HTTP/HTTPS/TCP que expondrá el Load Balancer. (Default HTTPS/443)
     * Default
