@@ -14,6 +14,6 @@ Solicitud de acceso a consola de Amazon Athena
     * Default
 
 * Workgroup (Opcional)
-    * DEV - ebi-dev-athena-workgroup
-    * STG - ebi-stg-athena-workgroup
-    * PRO - ebi-pro-athena-workgroup
+    * DEV - ebi-dev-query-workgroup
+    * STG - ebi-stg-query-workgroup
+    * PRO - ebi-pro-query-workgroup
