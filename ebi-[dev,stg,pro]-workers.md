@@ -8,7 +8,7 @@
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para la instancia(s). [1]
-    ebi-[dev,stg,pro]-worker-[i]
+    ebi-[dev,stg,pro]-worker-i[1-4]
 
 * Numero de instancias a desplegar. (Default 1)
     * 1 en DEV
