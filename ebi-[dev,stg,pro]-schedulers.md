@@ -8,7 +8,7 @@
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para la instancia(s). [1]
-    ebi-[dev,stg,pro]-scheduler-[1,2]
+    ebi-[dev,stg,pro]-scheduler-i[1,2]
 
 * Numero de instancias a desplegar. (Default 1)
     * 1 en DEV
