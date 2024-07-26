@@ -12,7 +12,7 @@
 * Dominio a publicar en el Load Balancer. [1,2]
 
 * Instancia(s) EC2 a exponer.
-    * ebi-[stg,pro]-webserver-[1]
+    * ebi-[stg,pro]-webserver-i[1,2]
 
 * Puerto(s) HTTP/HTTPS/TCP de las instancia(s) que consumirá el Load Balancer. (Default HTTPS/443)
     * HTTP/8080
