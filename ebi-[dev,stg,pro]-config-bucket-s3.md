@@ -1,7 +1,8 @@
 # Solicitud de Bucket S3
 
 * Descripción del propósito del Bucket. (Breve, 1 Linea)
-
+    * To save the Airflow process logs, Airflow plugins, Glue job code
+  
 * Nombre/e-mail de Dueño y Relevo del Bucket.
     * Jorge Luis Villanueva <jorge.villanueva@freshconsulting.com>
     * Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com>
