@@ -17,12 +17,12 @@
     * Redis
 
 * Engine Version. (Compatibility - Opcional)
-    * 5.0.5
+    * 7.0
 
 * Tipo de nodo. (Default cache.t3.micro)
-    * DEV: cache.t3.micro
-    * STG: cache.t3.small
-    * PRO: cache.t3.medium
+    * DEV: cache.t4g.micro
+    * STG: cache.t4g.small
+    * PRO: cache.t4g.medium
 
 * Habiltar modo Cluster. (Solo en Redis. Default Desactivado)
   * Número de Shards.
