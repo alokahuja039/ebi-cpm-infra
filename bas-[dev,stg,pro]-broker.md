@@ -24,7 +24,8 @@
     * STG: cache.t4g.small
     * PRO: cache.t4g.medium
 
-* Habiltar modo Cluster. (Solo en Redis. Default Desactivado)
+* Habiltar modo Cluster. (Solo en Redis. Default Desactivado)  
+Solo para [stg,prod]
   * Número de Shards.
     * 2
 
