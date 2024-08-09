@@ -124,10 +124,6 @@
 | athena.us-east-1.amazonaws.com           | ebi-dev-config-data.aws-us-east-1.ebi.i   | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
 | athena.us-east-1.amazonaws.com           | ebi-dev-raw-data.aws-us-east-1.ebi.i      | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
 | athena.us-east-1.amazonaws.com           | ebi-dev-master-data.aws-us-east-1.ebi.i   | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
-| [BALANCER-STG-IP]                        | ebi-stg-webserver-i1.aws-us-east-1.ebi.i  | 8080/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Instances to be balanced                                                                        |
-| [BALANCER-STG-IP]                        | ebi-stg-webserver-i2.aws-us-east-1.ebi.i  | 8080/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Instances to be balanced                                              |
-| [BALANCER-PRO-IP]                        | ebi-pro-webserver-i1.aws-us-east-1.ebi.i  | 8080/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Instances to be balanced                                              |
-| [BALANCER-PRO-IP]                        | ebi-pro-webserver-i2.aws-us-east-1.ebi.i  | 8080/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Instances to be balanced                                              |
 
 * Externas. (Internet, VPN, VPC Peering o Direct Connect)
 
