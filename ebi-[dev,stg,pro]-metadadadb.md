@@ -8,10 +8,10 @@
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para la instancia(s). [1]
-    * ebi-[dev,stg,pro]-metadatadb-i1
+    * ebi-[dev,stg,pro]-metadatadb
 
-* Nombre propuesto para schema de base de datos. [2]
-    * ebi_airflowdb
+* Nombre propuesto para schema de base de datos. [2]  
+  
 
 * Motor de base de datos. (Default MySQL/Lastest)
     * PostgreSQL 16.3
