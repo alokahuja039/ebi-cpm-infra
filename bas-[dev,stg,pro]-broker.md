@@ -8,7 +8,7 @@
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 
 * Nombre propuesto para el ElastiCache. (Opcional)
-    * ebi-[dev,stg,pro]-broker-i1
+    * ebi-[dev,stg,pro]-broker
 
 * Etapa del ElastiCache. (Default DEV, STG y PRO)
     * Default
@@ -25,7 +25,7 @@
     * PRO: cache.t4g.medium
 
 * Habiltar modo Cluster. (Solo en Redis. Default Desactivado)  
-Solo para [stg,prod]
+Solo para [stg,pro]
   * Número de Shards.
     * 2
 
