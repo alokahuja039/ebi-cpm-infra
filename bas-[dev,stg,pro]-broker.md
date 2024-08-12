@@ -52,7 +52,10 @@ Solo para [stg,pro]
     * Default
 
 * Configuración adicional- Parámetros de instancia. [1]
-* Endpoint. (Entrega) [2]  
+* Endpoint. (Entrega) [2]
+    * DEV: ebi-dev-broker.aws-us-east-1.ebi.i
+    * STG: ebi-stg-broker.aws-us-east-1.ebi.i
+    * PRO: ebi-pro-broker.aws-us-east-1.ebi.i
 
 *Notas:*  
 [1] Opcional.  
