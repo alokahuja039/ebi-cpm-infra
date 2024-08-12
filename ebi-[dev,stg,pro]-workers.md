@@ -29,7 +29,7 @@
     * Default
 
 * Requerimiento de Software pre-instalado/cargado. [1]
-    * Python: 3.8
+    * Python: 3.8 o superior
     * Docker
     * Docker-compose
     * Htop
