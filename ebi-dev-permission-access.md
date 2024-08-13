@@ -6,7 +6,7 @@
   
 
 * Aplicativo/Componente.  
-  ebi-dev-worker-i1
+    * ebi-dev-worker-i1
   
 
 * Etapa. (DEV, STG, PRO)  
