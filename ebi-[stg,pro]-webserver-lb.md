@@ -10,7 +10,7 @@
     * Default
 
 * Dominio a publicar en el Load Balancer. [1,2]
-    * 	ebi-[stg,pro]-webserver.aws-us-east-1.ebi.i
+    * ebi-[stg,pro]-webserver.aws-us-east-1.ebi.i
     
 * Instancia(s) EC2 a exponer.
     * ebi-[stg,pro]-webserver-i[1,2]
