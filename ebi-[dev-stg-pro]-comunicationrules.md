@@ -124,6 +124,15 @@
 | athena.us-east-1.amazonaws.com           | ebi-dev-config-data.aws-us-east-1.ebi.i   | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
 | athena.us-east-1.amazonaws.com           | ebi-dev-raw-data.aws-us-east-1.ebi.i      | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
 | athena.us-east-1.amazonaws.com           | ebi-dev-master-data.aws-us-east-1.ebi.i   | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
+| glue.us-east-1.amazonaws.com             | ebi-[stg,pro]-config-data.aws-us-east-1.ebi.i   | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                                            |
+| glue.us-east-1.amazonaws.com             | ebi-[stg,pro]-raw-data.aws-us-east-1.ebi.i      | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                                            |
+| glue.us-east-1.amazonaws.com             | ebi-[stg,pro]-master-data.aws-us-east-1.ebi.i   | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                                            |
+| athena.us-east-1.amazonaws.com           | ebi-[stg,pro]-config-data.aws-us-east-1.ebi.i   | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
+| athena.us-east-1.amazonaws.com           | ebi-[stg,pro]-raw-data.aws-us-east-1.ebi.i      | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
+| athena.us-east-1.amazonaws.com           | ebi-[stg,pro]-master-data.aws-us-east-1.ebi.i   | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To get data or jobs froms s3                                                                    |
+| ebi-dev-webserver-i1.aws-us-east-1.ebi.i | ebi-dev-config-data.aws-us-east-1.ebi.i | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Webservers fetch the status of the tasks in database                                            |
+| ebi-stg-webserver-i[1,2].aws-us-east-1.ebi.i | ebi-stg-config-data.aws-us-east-1.ebi.i | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Webservers fetch the status of the tasks in database                                            |
+| ebi-pro-webserver-i[1,2].aws-us-east-1.ebi.i | ebi-pro-config-data.aws-us-east-1.ebi.i | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Webservers fetch the status of the tasks in database                                            |
 
 * Externas. (Internet, VPN, VPC Peering o Direct Connect)
 
@@ -133,6 +142,7 @@
 | ebi-pro-worker-i2.aws-us-east-1.ebi.i                | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
 | ebi-pro-worker-i3.aws-us-east-1.ebi.i                | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
 | ebi-pro-worker-i4.aws-us-east-1.ebi.i                | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
+
 *Notas:*  
 [1] Uso de Infraestructura.  
 
