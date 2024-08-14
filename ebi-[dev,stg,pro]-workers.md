@@ -39,8 +39,7 @@
 
 
 * Punto de montaje.(Tipo, destino y montaje) [1][2]
-    * /SharedData  
-
+    * /SharedData
 
 *Notas:*  
 [1] Opcional.  
