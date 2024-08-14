@@ -38,6 +38,7 @@
     * Aws client
 
 * Punto de montaje.(Tipo, destino y montaje) [1][2]
+    * /SharedData  
 
 *Notas:*  
 [1] Opcional.  
