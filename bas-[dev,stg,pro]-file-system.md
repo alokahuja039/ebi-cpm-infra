@@ -15,12 +15,7 @@
     * STG, PRO: Regional
 
 * Periodo de retención de respaldos. (Default - DEV 1 día, STG 3 días y PRO 7 días) 
-    * DEV, STG, PRO: Default  
-
-
-* Punto de montaje.(Tipo, destino y montaje) [1][2]  
-    * /SharedData  
-
+    * DEV, STG, PRO: Default
 
 * Lifecycle policy (Default Desactivado) [1]
 
