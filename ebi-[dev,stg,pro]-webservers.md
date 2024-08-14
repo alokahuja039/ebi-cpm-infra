@@ -39,7 +39,9 @@
 
 
 * Punto de montaje.(Tipo, destino y montaje) [1][2]
-    * /SharedData  
+    * Montaje: /SharedData
+    * Tipo: EFS
+    * Destino: ebi-[dev,stg,pro]-file-system
 
 *Notas:*  
 [1] Opcional.  
