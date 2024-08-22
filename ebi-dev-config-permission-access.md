@@ -6,6 +6,7 @@
   
 
 * Aplicativo/Componente.  
+    * ebi-dev-webserver-i1
     * ebi-dev-scheduler-i1
   
 
@@ -14,7 +15,7 @@
 
 | Servicio AWS | Recurso AWS                                                | AWS Actions                                                                                                                                                                                                                                                                                                   |
 |--------------|------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Amazon S3 | ebi-dev-config-data, ebi-dev-raw-data, ebi-dev-master-data | "s3:PutObject", "s3:PutObjectAcl", "s3:GetObject", "s3:GetObjectAcl", "s3:DeleteObject", "s3:ListBucket"                                                                                                                                                                                                      |
+| Amazon S3 | ebi-dev-config-data | "s3:PutObject", "s3:PutObjectAcl", "s3:GetObject", "s3:GetObjectAcl", "s3:DeleteObject", "s3:ListBucket"                                                                                                                                                                                                      |
 
 * IAM Role(EC2) [2,3]  
   
