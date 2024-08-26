@@ -26,8 +26,10 @@
         * ebi-pro-raw-data
         * ebi-pro-master-data
 
-* IAM Role [2]  
-* IAM Group [2]  
+* IAM Role [2]
+    * ebi-[dev,stg,pro]-glue-role
+* IAM Group [2]
+    * ebi-developers-glue-[dev,stg,pro]
 
 *Notas:*  
 Para el caso de:
