@@ -4,8 +4,8 @@
 
 | Nombre completo | Correo electrónico | IAM Group                       |
 |-----------------|--------------------|---------------------------------|
-|  Jorge Luis Villanueva                |<jorge.villanueva@freshconsulting.com>                    | ebi-[dev,stg,pro]-etl-workgroup |
-|  Erick Rodriguez Alcantar               |<erick.rodriguez@freshconsulting.com>                   | ebi-[dev,stg,pro]-etl-workgroup |
+|  Jorge Luis Villanueva                |<jorge.villanueva@freshconsulting.com>                    | ebi-developers-glue-[dev,stg,pro] |
+|  Erick Rodriguez Alcantar               |<erick.rodriguez@freshconsulting.com>                   | ebi-developers-glue-[dev,stg,pro] |
 
 
   * Externo.
