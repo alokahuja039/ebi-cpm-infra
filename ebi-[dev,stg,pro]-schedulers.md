@@ -37,7 +37,11 @@
     * Telnet
     * Aws client
 
+
 * Punto de montaje.(Tipo, destino y montaje) [1][2]
+    * Montaje: /SharedData
+    * Tipo: EFS
+    * Destino: ebi-[dev,stg,pro]-file-system.aws-us-east-1.ebi.i
 
 *Notas:*  
 [1] Opcional.  
