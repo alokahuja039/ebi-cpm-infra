@@ -18,7 +18,7 @@
 | Amazon S3 | ebi-dev-config-data | "s3:PutObject", "s3:PutObjectAcl", "s3:GetObject", "s3:GetObjectAcl", "s3:DeleteObject", "s3:ListBucket"                                                                                                                                                                                                      |
 
 * IAM Role(EC2) [2,3] 
-    * ebi-[dev,stg,pro]-[scheduler,webserver]-ec2
+    * ebi-dev-[scheduler,webserver]-ec2
   
 
 *Notas:*  
