@@ -19,7 +19,8 @@
 | Amazon Athena | ebi-stg-query-workgroup                                    | "athena:StartQueryExecution", "athena:GetQueryResults", "athena:GetWorkGroup", "athena:StopQueryExecution", "athena:GetQueryExecution"                                                                                                                                                                        |
 | Amazon S3 | ebi-stg-config-data, ebi-stg-raw-data, ebi-stg-master-data | "s3:PutObject", "s3:PutObjectAcl", "s3:GetObject", "s3:GetObjectAcl", "s3:DeleteObject", "s3:ListBucket"                                                                                                                                                                                                      |
 
-* IAM Role(EC2) [2,3]  
+* IAM Role(EC2) [2,3]
+    * ebi-stg-worker-ec2
   
 
 *Notas:*  
