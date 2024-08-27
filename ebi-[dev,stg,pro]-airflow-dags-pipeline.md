@@ -11,7 +11,8 @@
     * ebi-[dev,stg,pro]-worker-i[1-4]
 * Repository name.
     * ebi-cpm-airflow-dags
-* Assigned user name. [3]  
+* Assigned user name. [3]
+    * bb-pipelines
 
 *Notes:*  
 [1] AWS CodeCommit, Azure DevOps, GCP Cloud Source, GitLab, GitHub, BitBucket, etc.   
