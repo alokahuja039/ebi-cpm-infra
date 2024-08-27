@@ -6,8 +6,8 @@
   
 
 * Aplicativo/Componente.  
-    * ebi-stg-webserver-i1
-    * ebi-stg-scheduler-i1
+    * ebi-stg-webserver-i[1,2]
+    * ebi-stg-scheduler-i[1,2]
   
 
 * Etapa. (DEV, STG, PRO)  
