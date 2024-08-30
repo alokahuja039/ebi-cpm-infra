@@ -6,8 +6,8 @@
   
 
 * Aplicativo/Componente.  
-    * ebi-stg-webserver-i1
-    * ebi-stg-scheduler-i1
+    * ebi-stg-webserver-i[1,2]
+    * ebi-stg-scheduler-i[1,2]
   
 
 * Etapa. (DEV, STG, PRO)  
@@ -17,7 +17,8 @@
 |--------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Amazon S3 | ebi-stg-config-data | "s3:PutObject", "s3:PutObjectAcl", "s3:GetObject", "s3:GetObjectAcl", "s3:DeleteObject", "s3:ListBucket"                                                                                                                                                                                                      |
 
-* IAM Role(EC2) [2,3]  
+* IAM Role(EC2) [2,3]
+    * ebi-stg-[webserver,scheduler]-ec2
   
 
 *Notas:*  
