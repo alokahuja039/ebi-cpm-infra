@@ -4,7 +4,7 @@
 
 | Nombre completo | Correo electrónico | Etapa | Servicio AWS | Recurso AWS | AWS Actions | AWS Access[2][3] | Vigencia[1] |
 |-----------------|--------------------|-------|--------------|-------------|-------------|------------------|-------------|
-| Jorge Luis Villanueva Atrisco | <jorge.villanueva@atomic32.com> | PRO | AWS Secrets Manager | secretsmanager | CreateSecret, DeleteSecret, DescribeSecret, GetSecretValue, ListSecrets, ListSecretVersionIds, PutSecretValue, UpdateSecret | 2 |             |
+| Jorge Luis Villanueva Atrisco | <jorge.villanueva@atomic32.com> | PRO | AWS Secrets Manager | secretsmanager | "secretsmanager:CreateSecret", "secretsmanager:DeleteSecret", "secretsmanager:DescribeSecret", "secretsmanager:GetSecretValue", "secretsmanager:ListSecrets", "secretsmanager:ListSecretVersionIds", "secretsmanager:PutSecretValue", "secretsmanager:UpdateSecret" | Access Key ID |             |
 
   * Externo.
 
