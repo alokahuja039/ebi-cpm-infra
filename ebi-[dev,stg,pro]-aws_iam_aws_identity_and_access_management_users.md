@@ -16,7 +16,7 @@
 
 | Nombre completo | Correo electrónico | Puesto | Area/Departamento | Teléfono | Jefe directo | Etapa | Servicio AWS | Recurso AWS | AWS Actions | AWS Access[2][3] | Vigencia[1] |
 | --------------- | ------------------ | ------ | ----------------- | -------- | ------------ | ----- | ------------ | ----------- | ----------- | ---------------- | ----------- |
-|                 |                    |        |                   |          |              |       |              |             |             |                  |             |
+| Christopher Weber | <weber@aopartner.com> | Senior Managing Director | SPOT Analytics |  248-320-8834 |  | PRO | S3 | ebi-pro-master-data/smp/data/ | "s3:GetObject", "s3:GetObjectVersion" | Access Key ID |             |
 
 *Notas:*  
 [1] Opcional.  
