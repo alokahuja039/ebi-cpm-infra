@@ -6,6 +6,7 @@
 |-----------------|--------------------|---------------------------------|
 |  Jorge Luis Villanueva                |<jorge.villanueva@freshconsulting.com>                    | ebi-developers-glue-[dev,stg,pro] |
 |  Erick Rodriguez Alcantar               |<erick.rodriguez@freshconsulting.com>                   | ebi-developers-glue-[dev,stg,pro] |
+|  Raúl Estrada Valenciano               |<raul.estrada@freshconsulting.com>                   | ebi-developers-glue-[dev,stg,pro] |
 
 
   * Externo.
