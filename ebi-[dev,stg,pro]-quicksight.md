@@ -11,9 +11,9 @@ Solicitud de acceso a servicios de AWS
   * Amazon Athena
     * Cuenta de AWS. (Opcional)
     * Nombre de Bucket S3.
-      * ebi-dev-query-workgroup
-      * ebi-stg-query-workgroup
-      * ebi-pro-query-workgroup
+      * ebi-[dev,stg,pro]-config-data
+      * ebi-[dev,stg,pro]-raw-data
+      * ebi-[dev,stg,pro]-master-data
 
 Para más información sobre Amazon QuickSight consulta: 
 
