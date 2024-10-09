@@ -11,6 +11,7 @@
     * ebi-[dev,stg,pro]-worker-i[1-4]
 * Repository name.
     * ebi-cpm-airflow-dags
+    * ebi-cpm-airflow
 * Assigned user name. [3]
     * bb-pipelines
 
