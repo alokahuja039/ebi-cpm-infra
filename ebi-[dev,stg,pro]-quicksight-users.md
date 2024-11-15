@@ -12,7 +12,7 @@
 
 | Nombre completo | Correo electrónico | Puesto | Teléfono | Jefe directo | Rol. (Author/Read Only) | Tipo de Identidad[1][2] |
 |-----------------|--------------------|--------|----------|--------------|-------------------------|-------------------------|
-| Adam Harting | adam@selectinsights.com | BI/PM Consultant | N/A | Alejandra Zertuche | Read Only | QuickSight |
+| Adam Harting | admin@selectinsights.com | BI/PM Consultant | N/A | Alejandra Zertuche | Author | QuickSight |
 
 *Roles:*  
 - Author pueden crear "data sources, data sets, analyses y dashboards” y compartir “Dashboards” con otros usuarios de Amazon QuickSight.
