@@ -1,7 +1,7 @@
 # Solicitud de Instancias Elastic Cloud Compute (EC2)
 
 * Descripción del propósito de la instancia(s). (Breve, 1 Linea)
-    * Instancias que desplegarán aplicaciones web para la gestión de los KPIS de Select Insights.
+    * Instancias que desplegará el content management system (cms) de Select Insights.
 
 * Nombre/e-mail de Dueño y Relevo de la instancia(s).
     * Jorge Luis Villanueva <jorge.villanueva@freshconsulting.com>
