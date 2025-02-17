@@ -28,9 +28,6 @@
     * 8 GB en EBS para uso del aplicativo
 
 * Requerimiento de Software pre-instalado/cargado. [1]
-    * Npm v11.1.0
-    * React v18.3.1
-    * Vite v6.0.1
     * Docker
     * Docker-compose
     * Htop
