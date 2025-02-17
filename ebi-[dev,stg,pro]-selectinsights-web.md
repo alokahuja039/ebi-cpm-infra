@@ -8,7 +8,7 @@
     * Jennifer López <jenifer.lopez@freshconsulting.com>
 
 * Nombre propuesto para la instancia(s). [1]
-    * ebi-[dev,stg,pro]-selectinsight-web-i[1,2]
+    * ebi-[dev,stg,pro]-webapp-i[1,2]
 
 * Numero de instancias a desplegar. (Default 1)
     * DEV: 1
