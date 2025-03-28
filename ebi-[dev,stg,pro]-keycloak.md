@@ -8,7 +8,7 @@
   * Victor Franco <victor.franco@freshconsulting.com>
 
 * Nombre propuesto para la instancia(s). [1]
-  * ebi-[dev,stg,pro]-clk-i[1,2]
+  * ebi-[dev,stg,pro]-keycloak-i[1,2]
 
 * Numero de instancias a desplegar. (Default 1)
   * DEV: 1
