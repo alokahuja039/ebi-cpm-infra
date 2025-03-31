@@ -2,7 +2,7 @@ Solicitud de Instancia Amazon Relational Database Service (RDS)
 ========================================================
 
 * Descripción del propósito de la instancia(s). (Breve, 1 Linea)
-  * RDS Para la permanencia de datos en el backend del proyecto.
+    * RDS Para la permanencia de datos en el backend del proyecto.
   
 * Nombre/e-mail de Dueño y Relevo de la instancia(s).
   
@@ -12,30 +12,30 @@ Solicitud de Instancia Amazon Relational Database Service (RDS)
   Relevo|Victor Franco|<victor.franco@freshconsulting.com>
 
 * Nombre propuesto para la instancia(s). [1]
-  * ebi-[dev,stg,pro]-api-db
+    * ebi-[dev,stg,pro]-api-db
 
 * Nombre propuesto para schema de base de datos. [2]
-  * ebi
-  * keycloak
+    * ebi
+    * keycloak
 
 * Motor de base de datos. (Default MySQL/Lastest)
-  * Postgres 16
+    * Postgres 16
 
 * Tipo de instancia. (Default db.t3.micro)
-  * db.t3.micro
+    * db.t3.micro
 
 * Multi AZ. (Default Desactivado - Recomendado en instancias productivas.)
-  * DEV, STG - Desactivado
-  * PRO - Activado
+    * DEV, STG - Desactivado
+    * PRO - Activado
 
 * Etapa de la instancia. (Default DEV, STG y PRO)
-  * dev, stg, pro
+    * dev, stg, pro
 
 * Almacenamiento requerido. (Default 20 GB en EBS)
-  * 20 GB
+    * 20 GB
 
 * Periodo de retención de Backups/Snapshots. (Default - DEV 1 día, STG 3 días y PRO 7 días)
-  * DEV 1 día, STG 3 días y PRO 7 días
+    * DEV 1 día, STG 3 días y PRO 7 días
 
 * Configuración adicional- Parametros de base de datos. [1]
 * Replica. [1]
