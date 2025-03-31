@@ -25,7 +25,9 @@
   * DEV, STG y PRO
 
 * Almacenamiento requerido. (Default 8 GB en EBS para uso del aplicativo)
-  * 30 GB en EBS para uso del aplicativo
+  * DEV - 15 GB en EBS para uso del aplicativo
+  * STG - 20 GB en EBS para uso del aplicativo
+  * PRO - 30 GB en EBS para uso del aplicativo
 
 * Requerimiento de Software pre-instalado/cargado. [1]
   * Docker
