@@ -1,0 +1,31 @@
+# Solicitud AWS Transfer Family
+
+* Descripción del propósito de AWS Transfer Family (Breve, 1 Linea)
+    * Manage and share data with simple, secure, and scalable file transfers
+* Nombre/e-mail de Dueño y Relevo de AWS Transfer Family.
+    * Jorge Luis Villanueva Atrisco <jorge.villanueva@atomic32.com>
+    * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
+* Nombre propuesto para el servidor. [1]
+    * ebi-[dev,stg,pro]-transfer
+* Etapa. (Default DEV, STG y PRO)
+    * DEV, STG y PRO
+
+* Protocolos a habilitar (SFTP, AS2, FTPS, FTP. Default SFTP).
+    * SFTP
+* Proveedor de identidad (Servicio gestionado, AWS Directory Service, Custom Identity Provider. Default Servicio
+  gestionado).
+    * Servicio gestionado
+* Configuración de Endpoint(Público accesible en internet, Privado. Default privado).
+* Endpoint y zonas de diponibilidad (Aplica únicamente para endpoints privados. Default VPC Alojada, zona de
+  disponibilidad 1a).
+* Almacenamiento de los datos (S3, EFS).
+    * S3
+
+Para más información sobre Amazon Transfer Family consulta:
+[AWS Transfer Family](https://aws.amazon.com/es/aws-transfer-family/)
+[Configuring an SFTP, FTPS, or FTP server endpoint](https://docs.aws.amazon.com/transfer/latest/userguide/sftp-for-transfer-family.html)
+
+*Notas:*  
+[1] Opcional
+
+> Versión 1.0.0_20250328
