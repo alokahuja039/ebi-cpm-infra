@@ -19,7 +19,8 @@
   * Debian 12
 
 * Tipo de instancia. (Default t3a.nano)
-  * t3a.small
+  * DEV - t3a.micro
+  * [STG, PRO] - t3a.small
 
 * Etapa de la instancia. (Default DEV, STG y PRO)
   * DEV, STG y PRO
