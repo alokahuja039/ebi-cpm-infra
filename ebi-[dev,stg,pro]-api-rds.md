@@ -12,7 +12,7 @@ Solicitud de Instancia Amazon Relational Database Service (RDS)
   Relevo|Victor Franco|<victor.franco@freshconsulting.com>
 
 * Nombre propuesto para la instancia(s). [1]
-    * ebi-[dev,stg,pro]-api-db
+    * ebi-[dev,stg,pro]-apidb
 
 * Nombre propuesto para schema de base de datos. [2]
     * ebi
