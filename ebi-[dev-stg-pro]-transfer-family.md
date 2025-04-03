@@ -21,7 +21,7 @@
     * VPC Alojada, zona de disponibilidad 1a
 * Almacenamiento de los datos (S3, EFS).
     * S3
-        * ebi-[dev,stg,pro]-raw-data
+        * ebi-[dev,stg,pro]-raw-data/smp/data/core_kpi_files/
 
 Para más información sobre Amazon Transfer Family consulta:
 [AWS Transfer Family](https://aws.amazon.com/es/aws-transfer-family/)
