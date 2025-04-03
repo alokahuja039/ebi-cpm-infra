@@ -5,7 +5,7 @@ Solicitud de Instancia Amazon Relational Database Service (RDS)
     * RDS Para la permanencia de datos en el backend del proyecto.
   
 * Nombre/e-mail de Dueño y Relevo de la instancia(s).
-    * Jorge Luis Villanueva Atrisco <jorge.villanueva@atomic32.com>
+    * Jorge Luis Villanueva Atrisco <jorge.villanueva@freshconsulting.com>
     * Victor Franco <victor.franco@freshconsulting.com>
 
 * Nombre propuesto para la instancia(s). [1]
