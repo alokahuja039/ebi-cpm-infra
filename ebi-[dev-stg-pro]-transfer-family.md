@@ -16,10 +16,13 @@
   gestionado).
     * Servicio gestionado
 * Configuración de Endpoint(Público accesible en internet, Privado. Default privado).
+    * Privado
 * Endpoint y zonas de diponibilidad (Aplica únicamente para endpoints privados. Default VPC Alojada, zona de
   disponibilidad 1a).
+    * VPC Alojada, zona de disponibilidad 1a
 * Almacenamiento de los datos (S3, EFS).
     * S3
+        * ebi-[dev,stg,pro]-raw-data
 
 Para más información sobre Amazon Transfer Family consulta:
 [AWS Transfer Family](https://aws.amazon.com/es/aws-transfer-family/)
