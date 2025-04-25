@@ -6,7 +6,7 @@
     * Jorge Luis Villanueva Atrisco <jorge.villanueva@atomic32.com>
     * Erick Rodriguez Alcantar <erick.rodriguez@atomic32.com>
 * Nombre propuesto para el servidor. [1]
-    * ebi-[dev,stg,pro]-transfer
+    * ebi-[dev,stg,pro]-transfer   
 * Etapa. (Default DEV, STG y PRO)
     * DEV, STG y PRO
 * Protocolos a habilitar (SFTP, AS2, FTPS, FTP. Default SFTP).
@@ -22,12 +22,16 @@
 * Almacenamiento de los datos (S3, EFS).
     * S3
         * ebi-[dev,stg,pro]-raw-data/smp/data/core_kpi_files/
+* Endpoint. (Entrega) [2]
+    * ebi-transfer-server.aws-us-east-1.ebi.i
 
 Para más información sobre Amazon Transfer Family consulta:
 [AWS Transfer Family](https://aws.amazon.com/es/aws-transfer-family/)
 [Configuring an SFTP, FTPS, or FTP server endpoint](https://docs.aws.amazon.com/transfer/latest/userguide/sftp-for-transfer-family.html)
 
+
 *Notas:*  
-[1] Opcional
+[1] Opcional.  
+[2] Uso interno de Infraestructura. 
 
 > Versión 1.0.0_20250328
