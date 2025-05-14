@@ -10,9 +10,9 @@
 
   * Externo.
 
-| Nombre completo | Correo electrónico | Puesto | Area/Departamento | Teléfono | Jefe directo | Workgroup |
-|-----------------|--------------------|--------|-------------------|----------|--------------|-----------|
-|                 |                    |        |                   |          |              |           |
+| Nombre completo | Correo electrónico   | Puesto          | Area/Departamento | Teléfono | Jefe directo                      | Workgroup               |
+|-----------------|----------------------|-----------------|-------------------|----------|-----------------------------------|-------------------------|
+| Amanda Madera   | <amanda@enflux.com>  | Data Scientist  | Data              | N/A      | Olufemi Adeojo <femi@enflux.com>  | ebi-pro-query-workgroup |
 
 *Notas:*  
 [1] Opcional.  
