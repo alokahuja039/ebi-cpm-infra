@@ -133,15 +133,16 @@
 
 * Externas. (Internet, VPN, VPC Peering o Direct Connect)
 
-| IP/Red y  Hostname/Dominio Origen             | IP/Red y Hostname/Dominio Destino | Puerto Destino | Proxy(URL o Activo) [1] | Solicita                        | Propósito/Servicio | Dueño/ Relevo | Locación |
-|-----------------------------------------------|-----------------------------------|----------------|-------------------------|---------------------------------|--------------------|---------------|----------|
-| ebi-pro-worker-i1.aws-us-east-1.ebi.i         | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
-| ebi-pro-worker-i2.aws-us-east-1.ebi.i         | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
-| ebi-pro-worker-i3.aws-us-east-1.ebi.i         | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
-| ebi-pro-worker-i4.aws-us-east-1.ebi.i         | services1.wd12.myworkday.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
-| ebi-pro-worker-i[1,2,3,4].aws-us-east-1.ebi.i | alchemysystems-continentaldairy.snowflakecomputing.com       | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees  |
-| glue.us-east-1.amazonaws.com                  | services1.wd12.myworkday.com | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                                               |
-| glue.us-east-1.amazonaws.com                  | alchemysystems-continentaldairy.snowflakecomputing.com | 443/tcp               | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                                               |
+| IP/Red y  Hostname/Dominio Origen             | IP/Red y Hostname/Dominio Destino | Puerto Destino | Proxy(URL o Activo) [1] | Solicita                                                                         | Propósito/Servicio | Dueño/ Relevo | Locación |
+|-----------------------------------------------|-----------------------------------|----------------|-------------------------|----------------------------------------------------------------------------------|--------------------|---------------|----------|
+| ebi-pro-worker-i1.aws-us-east-1.ebi.i         | services1.wd12.myworkday.com       | 443/tcp        | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees                                                   |
+| ebi-pro-worker-i2.aws-us-east-1.ebi.i         | services1.wd12.myworkday.com       | 443/tcp        | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees                                                   |
+| ebi-pro-worker-i3.aws-us-east-1.ebi.i         | services1.wd12.myworkday.com       | 443/tcp        | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees                                                   |
+| ebi-pro-worker-i4.aws-us-east-1.ebi.i         | services1.wd12.myworkday.com       | 443/tcp        | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees                                                   |
+| ebi-pro-worker-i[1,2,3,4].aws-us-east-1.ebi.i | alchemysystems-continentaldairy.snowflakecomputing.com       | 443/tcp        | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | To extract data from employees                                                   |
+| glue.us-east-1.amazonaws.com                  | services1.wd12.myworkday.com | 443/tcp        | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                             |
+| glue.us-east-1.amazonaws.com                  | alchemysystems-continentaldairy.snowflakecomputing.com | 443/tcp        | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group                             |
+| ebi-pro-worker-i[1,2,3,4].aws-us-east-1.ebi.i | 172.18.14.1 						 | 1433/tcp       | cdf.lbe.aws-us-east-1.ebi.i:14333 |Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use Airflow workers to extract, transform and load data from from CDFSW database |
 
 
 *Notas:*  
