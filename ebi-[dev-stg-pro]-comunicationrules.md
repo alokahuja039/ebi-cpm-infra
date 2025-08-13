@@ -144,6 +144,7 @@
 | glue.us-east-1.amazonaws.com                  | alchemysystems-continentaldairy.snowflakecomputing.com | 443/tcp        | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use the S3 services to store the data for milk group           |
 | ebi-pro-worker-i[1,2,3,4].aws-us-east-1.ebi.i | 172.18.14.1 						 | 1433/tcp       | cdf.lbe.aws-us-east-1.ebi.i:14333 | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Use Airflow workers to extract, transform and load data from from CDFSW database |
 | ebi-pro-worker-i[1,2,3,4].aws-us-east-1.ebi.i | hooks.slack.com 					 | 443/tcp        | proxy.lbe.aws-us-east-1.ebi.i:3128 | Erick Rodriguez Alcantar <erick.rodriguez@freshconsulting.com> | Webhook api to send the alerts of Airflow                      |
+| ebi-pro-worker-i[1,2,3,4].aws-us-east-1.ebi.i | app.motherduck.com 					 | 443/tcp        |  | Jorge Luis Villanueva Atrisco <jorge.villanueva@freshconsulting.com> | Endpoint to run queries on MotherDuck                                          |
 
 *Notas:*  
 [1] Uso de Infraestructura.  
